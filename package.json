@@ -221,7 +221,7 @@
     "dependencies": {
         "asar": "^3.2.0",
         "command-exists": "^1.2.9",
-        "compressing": "^2.0.0",
+        "compressing": "^2.1.5",
         "execa": "^9.6.0",
         "jszip": "^3.10.1",
         "pretty-bytes": "^7.0.0"
